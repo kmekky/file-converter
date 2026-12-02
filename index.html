@@ -98,7 +98,7 @@ footer{max-width:900px;margin:0 auto;padding:10px 14px 28px;color:var(--mut);fon
 (function(){
 'use strict';
 var I={
-ar:{app:'محوّل الملفات',credit:'صُنع لكريم مكي',ver:'الإصدار 1',dropT:'اسحب الملفات هنا أو المس للاختيار',dropS:'صور · PDF · Word · Excel · PowerPoint · صوت · فيديو',priv:'التحويل يتم على جهازك داخل المتصفح، ولا تُرفع ملفاتك لأي خادم. (الفيديو والصيغ الصوتية الإضافية تنزّل مكوّن FFmpeg من الإنترنت أول مرة فقط.)',
+ar:{app:'محوّل الملفات',credit:'صُنع لكريم مكي',ver:'الإصدار 2',dropT:'اسحب الملفات هنا أو المس للاختيار',dropS:'صور · PDF · Word · Excel · PowerPoint · صوت · فيديو',priv:'التحويل يتم على جهازك داخل المتصفح، ولا تُرفع ملفاتك لأي خادم. (الفيديو والصيغ الصوتية الإضافية تنزّل مكوّن FFmpeg من الإنترنت أول مرة فقط.)',
 to:'تحويل إلى',convert:'حوّل',all:'حوّل الكل',clear:'مسح القائمة',download:'تنزيل',share:'مشاركة',zip:'تنزيل الكل ZIP',mergeImg:'ادمج الصور في PDF واحد',mergePdf:'ادمج ملفات PDF في ملف واحد',
 quality:'الجودة',size:'الحجم',orig:'الأصلي',scale:'دقة الصفحات',bitrate:'معدل البت',wait:'في الانتظار',working:'جارٍ التحويل…',done:'تم',fail:'تعذّر التحويل: ',unsup:'نوع الملف غير مدعوم',noTarget:'لا توجد صيغ تحويل متاحة لهذا النوع',
 pg:'صفحة',loadff:'جارٍ تنزيل مكوّن FFmpeg (حوالي 30 ميجابايت، مرة واحدة)…',ffnet:'يحتاج هذا التحويل اتصالاً بالإنترنت لتنزيل مكوّن FFmpeg أول مرة.',big:'الملف كبير وقد يتعذّر على الموبايل: ',slide:'الشريحة',
@@ -110,7 +110,7 @@ cat:[['الصور','y','JPG/PNG/WEBP/GIF/BMP/SVG ← JPG أو PNG أو WEBP أو
 ['PowerPoint','p','PPTX ← استخراج نصوص الشرائح فقط (TXT). لا يوجد تحويل إلى PDF أو صور.'],
 ['صوت','y','MP3/WAV/OGG/M4A/FLAC ← MP3 أو WAV بدون إنترنت؛ OGG وM4A وFLAC بعد تنزيل مكوّن FFmpeg.'],
 ['فيديو','p','MP4/WEBM/MOV/MKV ← MP3 أو WAV (استخراج الصوت) أو MP4 أو WEBM. يحتاج إنترنت أول مرة وبطيء مع الملفات الكبيرة.']]},
-en:{app:'File Converter',credit:'Made for Karim Mekky',ver:'Version 1',dropT:'Drag files here or tap to choose',dropS:'Images · PDF · Word · Excel · PowerPoint · Audio · Video',priv:'Conversion runs on your device in the browser; your files are never uploaded. (Video and extra audio formats download the FFmpeg component once, from the internet.)',
+en:{app:'File Converter',credit:'Made for Karim Mekky',ver:'Version 2',dropT:'Drag files here or tap to choose',dropS:'Images · PDF · Word · Excel · PowerPoint · Audio · Video',priv:'Conversion runs on your device in the browser; your files are never uploaded. (Video and extra audio formats download the FFmpeg component once, from the internet.)',
 to:'Convert to',convert:'Convert',all:'Convert all',clear:'Clear list',download:'Download',share:'Share',zip:'Download all as ZIP',mergeImg:'Merge images into one PDF',mergePdf:'Merge PDFs into one',
 quality:'Quality',size:'Size',orig:'Original',scale:'Page resolution',bitrate:'Bitrate',wait:'Waiting',working:'Converting…',done:'Done',fail:'Conversion failed: ',unsup:'Unsupported file type',noTarget:'No conversions available for this type',
 pg:'page',loadff:'Downloading the FFmpeg component (about 30 MB, once)…',ffnet:'This conversion needs internet the first time to download the FFmpeg component.',big:'Large file, may fail on a phone: ',slide:'Slide',
@@ -122,7 +122,7 @@ cat:[['Images','y','JPG/PNG/WEBP/GIF/BMP/SVG to JPG, PNG, WEBP or PDF, with resi
 ['PowerPoint','p','PPTX to the slides\' text only (TXT). No conversion to PDF or images.'],
 ['Audio','y','MP3/WAV/OGG/M4A/FLAC to MP3 or WAV offline; OGG, M4A and FLAC after downloading the FFmpeg component.'],
 ['Video','p','MP4/WEBM/MOV/MKV to MP3 or WAV (audio extract), MP4 or WEBM. Needs internet the first time and is slow on big files.']]},
-fr:{app:'Convertisseur de fichiers',credit:'Fait pour Karim Mekky',ver:'Version 1',dropT:'Glissez les fichiers ici ou touchez pour choisir',dropS:'Images · PDF · Word · Excel · PowerPoint · Audio · Vidéo',priv:'La conversion se fait sur votre appareil, dans le navigateur ; vos fichiers ne sont jamais envoyés. (La vidéo et certains formats audio téléchargent une fois le composant FFmpeg depuis Internet.)',
+fr:{app:'Convertisseur de fichiers',credit:'Fait pour Karim Mekky',ver:'Version 2',dropT:'Glissez les fichiers ici ou touchez pour choisir',dropS:'Images · PDF · Word · Excel · PowerPoint · Audio · Vidéo',priv:'La conversion se fait sur votre appareil, dans le navigateur ; vos fichiers ne sont jamais envoyés. (La vidéo et certains formats audio téléchargent une fois le composant FFmpeg depuis Internet.)',
 to:'Convertir en',convert:'Convertir',all:'Tout convertir',clear:'Vider la liste',download:'Télécharger',share:'Partager',zip:'Tout télécharger en ZIP',mergeImg:'Fusionner les images en un PDF',mergePdf:'Fusionner les PDF en un seul',
 quality:'Qualité',size:'Taille',orig:'Originale',scale:'Résolution des pages',bitrate:'Débit',wait:'En attente',working:'Conversion…',done:'Terminé',fail:'Échec de la conversion : ',unsup:'Type de fichier non pris en charge',noTarget:'Aucune conversion disponible pour ce type',
 pg:'page',loadff:'Téléchargement du composant FFmpeg (environ 30 Mo, une seule fois)…',ffnet:'Cette conversion nécessite Internet la première fois pour télécharger FFmpeg.',big:'Fichier volumineux, risque d\'échec sur téléphone : ',slide:'Diapositive',
@@ -188,19 +188,81 @@ async function cvPdf(it,prog){await lib('pdf');var buf=await readBuf(it.file),do
  return[{name:nm+'-'+it.target+'.zip',blob:await z.generateAsync({type:'blob',compression:'STORE'})}]}
 function isRTL(s){var a=(s.match(/[\u0590-\u08ff]/g)||[]).length,l=(s.match(/[A-Za-z]/g)||[]).length;return a>l}
 async function htmlToPdf(html,rtl,prog){await lib('pdflib');
- var W=794,H=1123,host=el('div');host.style.cssText='position:fixed;left:-10000px;top:0;width:'+W+'px;background:#fff';
- host.innerHTML='<div id="cvr" style="box-sizing:border-box;width:'+W+'px;padding:56px 60px;background:#fff;color:#000;font:15px/1.7 \'Noto Naskh Arabic\',\'Segoe UI\',Tahoma,Arial,sans-serif;direction:'+(rtl?'rtl':'ltr')+';text-align:start;overflow-wrap:anywhere">'+html+'</div>';
- document.body.appendChild(host);var root=host.firstChild;root.querySelectorAll('script,style,link,iframe,object').forEach(function(n){n.remove()});
- root.querySelectorAll('table').forEach(function(t){t.style.borderCollapse='collapse';t.style.width='100%'});root.querySelectorAll('td,th').forEach(function(c){c.style.border='1px solid #888';c.style.padding='4px 6px'});
- root.querySelectorAll('img').forEach(function(i){i.style.maxWidth='100%';i.style.height='auto'});
- await Promise.all([].map.call(root.querySelectorAll('img'),function(i){return i.complete?1:new Promise(function(r){i.onload=i.onerror=r})}));
- var total=Math.max(root.scrollHeight,H),xml=new XMLSerializer().serializeToString(root),pages=Math.ceil(total/H),doc=await PDFLib.PDFDocument.create();host.remove();
- for(var p=0;p<pages;p++){
-  var svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'"><foreignObject x="0" y="'+(-p*H)+'" width="'+W+'" height="'+(total)+'">'+xml.replace(/^<div/,'<div xmlns="http://www.w3.org/1999/xhtml"')+'</foreignObject></svg>';
-  var img=await new Promise(function(res,rej){var i=new Image();i.onload=function(){res(i)};i.onerror=function(){rej(new Error('render'))};i.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)});
-  var c=document.createElement('canvas');c.width=W*1.6;c.height=H*1.6;var x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(img,0,0,c.width,c.height);
-  var b=await toBlob(c,'image/jpeg',.9),im=await doc.embedJpg(await b.arrayBuffer()),pg=doc.addPage([595,842]);pg.drawImage(im,{x:0,y:0,width:595,height:842});prog((p+1)/pages)}
- return blobOf([await doc.save()],MIME.pdf)}
+ var W=794,H=1123,PX=60,PY=56,CW=W-2*PX,SC=1.8,GAP=8,
+  FAM="'Noto Naskh Arabic','Noto Sans Arabic','Segoe UI',Tahoma,Roboto,Arial,sans-serif",
+  d=new DOMParser().parseFromString('<!doctype html><body>'+html,'text/html'),body=d.body;
+ body.querySelectorAll('script,style,link,iframe,object').forEach(function(n){n.remove()});
+ var pdf=await PDFLib.PDFDocument.create(),cv=null,x=null,y=0,q=[],mc=document.createElement('canvas').getContext('2d'),count=0;
+ function newPage(){if(cv)q.push(cv);cv=document.createElement('canvas');cv.width=Math.round(W*SC);cv.height=Math.round(H*SC);x=cv.getContext('2d');x.setTransform(SC,0,0,SC,0,0);x.fillStyle='#fff';x.fillRect(0,0,W,H);x.textBaseline='alphabetic';y=PY}
+ async function drain(last){if(last&&cv){q.push(cv);cv=null}
+  while(q.length){var c=q.shift(),b=await toBlob(c,'image/jpeg',.9),im=await pdf.embedJpg(await b.arrayBuffer()),pg=pdf.addPage([595,842]);pg.drawImage(im,{x:0,y:0,width:595,height:842});c.width=c.height=0;count++}}
+ function font(s,b,i){return(i?'italic ':'')+(b?'bold ':'')+s+'px '+FAM}
+ function dirOf(t,dflt){var a=(t.match(/[\u0590-\u08ff\ufb1d-\ufdff\ufe70-\ufefc]/g)||[]).length,l=(t.match(/[A-Za-z]/g)||[]).length;return a+l==0?dflt:a>=l}
+ function runsOf(n,st,out){n.childNodes.forEach(function(c){
+   if(c.nodeType==3){out.push({t:c.nodeValue,b:st.b,i:st.i,u:st.u});return}
+   if(c.nodeType!=1)return;var tg=c.tagName.toLowerCase();
+   if(tg=='br'){out.push({br:1});return}
+   if(tg=='img'){out.push({img:c.getAttribute('src')});return}
+   if(tg=='ul'||tg=='ol'||tg=='table')return;
+   runsOf(c,{b:st.b||tg=='strong'||tg=='b',i:st.i||tg=='em'||tg=='i',u:st.u||tg=='u'||tg=='a'},out)})}
+ function layout(runs,width,size,bold,isR){var lines=[],cur={segs:[],w:0},sp=null;
+  function push(){lines.push(cur);cur={segs:[],w:0}}
+  runs.forEach(function(r){if(r.img)return;if(r.br){push();return}
+   var f=font(size,r.b||bold,r.i);mc.font=f;var spW=mc.measureText(' ').width;
+   (r.t||'').split(/\s+/).forEach(function(w,k,arr){
+    if(k>0)sp=spW;if(!w)return;
+    var ww=mc.measureText(w).width,add=(cur.segs.length?(sp==null?0:sp):0);
+    if(cur.segs.length&&cur.w+add+ww>width)push(),add=0;
+    if(ww>width){var ch=Array.from(w),s2='',cw=0;ch.forEach(function(c){var m=mc.measureText(c).width;if(cw+m>width&&s2){cur.segs.push({t:s2,f:f,u:r.u,w:cw,g:0});cur.w+=cw;push();s2='';cw=0}s2+=c;cw+=m});w=s2;ww=cw;add=0}
+    var l=cur.segs[cur.segs.length-1];
+    if(l&&l.f==f&&l.u==r.u&&add==spW&&!l.nosp){l.t+=' '+w;l.w+=spW+ww;cur.w+=spW+ww}
+    else{cur.segs.push({t:w,f:f,u:r.u,w:ww,g:add});cur.w+=add+ww}
+    sp=null})});
+  if(cur.segs.length||!lines.length)lines.push(cur);return lines}
+ function drawLines(lines,xL,width,yy,isR,size,color){var lh=size*1.6;
+  lines.forEach(function(L){var pos=isR?xL+width:xL;
+   L.segs.forEach(function(s){pos+=isR?-s.g:s.g;x.font=s.f;x.fillStyle=color||'#000';x.direction=isR?'rtl':'ltr';x.textAlign=isR?'right':'left';
+    var by=yy+size*1.15;x.fillText(s.t,pos,by);
+    if(s.u){x.fillRect(isR?pos-s.w:pos,by+2,s.w,1)}
+    pos+=isR?-s.w:s.w});yy+=lh});return yy}
+ function textOf(n){return n.textContent||''}
+ async function para(n,size,bold,indent,marker){var runs=[];runsOf(n,{},runs);var txt=runs.map(function(r){return r.t||''}).join(''),isR=dirOf(txt,rtl),lh=size*1.6;
+  var imgs=runs.filter(function(r){return r.img});
+  var xL=PX+(isR?0:indent),wd=CW-indent,lines=layout(runs,wd,size,bold,isR),empty=!lines.some(function(L){return L.segs.length});
+  if(!empty||!imgs.length){var first=true;
+   for(var k=0;k<lines.length;k++){if(y+lh>H-PY)newPage();
+    if(first&&marker){x.font=font(size,false,false);x.fillStyle='#000';x.direction=isR?'rtl':'ltr';x.textAlign=isR?'right':'left';x.fillText(marker,isR?PX+CW-(indent-24):PX+indent-24,y+size*1.15)}first=false;
+    y=drawLines([lines[k]],xL,wd,y,isR,size)}}
+  for(var j=0;j<imgs.length;j++)await image(imgs[j].img);
+  y+=GAP}
+ function loadImg(src){return new Promise(function(res){var i=new Image();i.onload=function(){res(i)};i.onerror=function(){res(null)};i.src=src})}
+ async function image(src){if(!src)return;var im=await loadImg(src);if(!im||!im.naturalWidth)return;var s=Math.min(1,CW/im.naturalWidth,(H-2*PY)/im.naturalHeight),w=im.naturalWidth*s,h=im.naturalHeight*s;
+  if(y+h>H-PY)newPage();x.drawImage(im,rtl?PX+CW-w:PX,y,w,h);y+=h+GAP}
+ function table(t){var rows=[].slice.call(t.querySelectorAll('tr')),nc=0,isR=dirOf(textOf(t),rtl),size=14,lh=size*1.6;
+  rows.forEach(function(r){nc=Math.max(nc,r.children.length)});if(!nc)return;var cw=CW/nc;
+  rows.forEach(function(r){var cells=[].slice.call(r.children).map(function(c){var runs=[];runsOf(c,{},runs);c.querySelectorAll('p,li').length&&0;return{lines:layout(runs,cw-12,size,c.tagName=='TH',isR),isR:dirOf(textOf(c),isR)}});
+   var mx=1;cells.forEach(function(c){mx=Math.max(mx,c.lines.length)});var rh=mx*lh+10;
+   if(y+rh>H-PY&&y>PY+10)newPage();
+   cells.forEach(function(c,i){var cx=isR?PX+CW-(i+1)*cw:PX+i*cw;x.strokeStyle='#888';x.lineWidth=1;x.strokeRect(cx,y,cw,rh);drawLines(c.lines,cx+6,cw-12,y+5,c.isR,size)});y+=rh});
+  y+=GAP}
+ async function list(l,depth){var ord=l.tagName.toLowerCase()=='ol',k=0,items=[].slice.call(l.children).filter(function(c){return c.tagName.toLowerCase()=='li'});
+  for(var i=0;i<items.length;i++){var li=items[i];k++;var tmp=li.cloneNode(true);[].slice.call(tmp.querySelectorAll('ul,ol')).forEach(function(n){n.remove()});
+   await para(tmp,15,false,28*(depth+1),ord?k+'.':'\u2022');
+   var subs=[].slice.call(li.children).filter(function(c){return/^(ul|ol)$/i.test(c.tagName)});for(var s=0;s<subs.length;s++)await list(subs[s],depth+1)}}
+ var HS={h1:26,h2:21,h3:18,h4:16,h5:15,h6:15};
+ async function walk(n){var kids=[].slice.call(n.children);
+  if(!kids.length&&n===body&&body.textContent.trim()){await para(body,15,false,0);return}
+  for(var i=0;i<kids.length;i++){var c=kids[i],tg=c.tagName.toLowerCase();
+   if(HS[tg])await para(c,HS[tg],true,0);
+   else if(tg=='ul'||tg=='ol')await list(c,0);
+   else if(tg=='table')table(c);
+   else if(tg=='img')await image(c.getAttribute('src'));
+   else if(c.querySelector('p,h1,h2,h3,h4,h5,h6,ul,ol,table,div')&&tg!='p')await walk(c);
+   else await para(c,15,false,0);
+   await drain(false);prog(Math.min(.95,(i+1)/kids.length))}}
+ newPage();await walk(body);await drain(true);
+ if(!count){newPage();await drain(true)}
+ return blobOf([await pdf.save()],MIME.pdf)}
 async function cvDocx(it,prog){await lib('mammoth');var buf=await readBuf(it.file),nm=base(it.file.name);
  if(it.target=='txt'){var r=await mammoth.extractRawText({arrayBuffer:buf});return[{name:nm+'.txt',blob:blobOf(['\ufeff'+r.value],MIME.txt)}]}
  var r=await mammoth.convertToHtml({arrayBuffer:buf}),tmp=el('div',0,r.value),rtl=isRTL(tmp.textContent||'');prog(.3);
@@ -208,7 +270,7 @@ async function cvDocx(it,prog){await lib('mammoth');var buf=await readBuf(it.fil
  var b=await htmlToPdf(r.value,rtl,function(x){prog(.3+.7*x)});return[{name:nm+'.pdf',blob:b}]}
 async function cvText(it,prog){var s=await it.file.text(),e=ext(it.file),html;
  if(e=='html'||e=='htm'){var d=new DOMParser().parseFromString(s,'text/html');d.querySelectorAll('script,style').forEach(function(n){n.remove()});html=d.body.innerHTML}
- else html='<div style="white-space:pre-wrap">'+esc(s)+'</div>';
+ else html=s.split(/\r?\n/).map(function(l){return'<p>'+(l.trim()?esc(l):'&nbsp;')+'</p>'}).join('');
  var tmp=el('div',0,html);return[{name:base(it.file.name)+'.pdf',blob:await htmlToPdf(html,isRTL(tmp.textContent||''),prog)}]}
 async function cvSheet(it,prog){await lib('xlsx');var e=ext(it.file),wb;
  if(e=='csv'||e=='tsv'){var tx=await it.file.text();wb=XLSX.read(tx,{type:'string'})}else wb=XLSX.read(await readBuf(it.file),{type:'array'});
