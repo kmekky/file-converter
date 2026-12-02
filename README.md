@@ -3,12 +3,12 @@
 تطبيق ويب (PWA) يحوّل الملفات على جهازك مباشرة داخل المتصفح — لا تُرفع ملفاتك إلى أي خادم.
 A web app (PWA) that converts files locally in your browser — your files never leave your device.
 
-**الإصدار 4 · Version 4** — https://kmekky.github.io/file-converter/
+**الإصدار 5 · Version 5** — https://kmekky.github.io/file-converter/
 
 ## ماذا يحوّل؟ · What it converts
 
 - **صور · Images:** JPG, PNG, WebP, GIF, BMP, SVG, AVIF, ICO, HEIC, TIFF, PSD, JXL, TGA, PPM, QOI, PCX, XBM, WBMP, HDR, DDS, ICNS, RAW (DNG/CR2/NEF/ARW…)
-- **PDF:** → Word (DOCX) مع دعم العربية، صور، نص، EPUB, PPTX, CBZ، تقسيم وضغط ودمج
+- **PDF:** → Word (DOCX) مع دعم العربية، صور، نص، EPUB, PPTX, CBZ، تقسيم وضغط ودمج — والملفات الممسوحة ضوئياً تُستخرج كنص قابل للتعديل بالتعرّف على الحروف (OCR عربي + إنجليزي)، وكذلك الصور → Word
 - **مستندات · Documents:** DOCX, ODT, RTF, EPUB, FB2, MD, TXT, HTML, EML
 - **جداول · Spreadsheets:** XLSX, XLS, ODS, CSV, TSV → …JSON, HTML, MD, PDF, GeoJSON, KML, GPX
 - **عروض · Presentations:** PPTX → PDF, PNG, JPG, TXT, MD
