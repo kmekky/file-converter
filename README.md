@@ -1,1 +1,27 @@
 # محوّل الملفات · File Converter
+
+تطبيق ويب (PWA) يحوّل الملفات على جهازك مباشرة داخل المتصفح — لا تُرفع ملفاتك إلى أي خادم.
+A web app (PWA) that converts files locally in your browser — your files never leave your device.
+
+**الإصدار 3 · Version 3** — https://kmekky.github.io/file-converter/
+
+## ماذا يحوّل؟ · What it converts
+
+- **صور · Images:** JPG, PNG, WebP, GIF, BMP, SVG, AVIF, ICO, HEIC, TIFF, PSD, JXL, TGA, PPM, QOI, PCX, XBM, WBMP, HDR, DDS, ICNS, RAW (DNG/CR2/NEF/ARW…)
+- **PDF:** → صور، نص، DOCX, EPUB, PPTX, CBZ، تقسيم وضغط ودمج
+- **مستندات · Documents:** DOCX, ODT, RTF, EPUB, FB2, MD, TXT, HTML, EML
+- **جداول · Spreadsheets:** XLSX, XLS, ODS, CSV, TSV → …JSON, HTML, MD, PDF, GeoJSON, KML, GPX
+- **عروض · Presentations:** PPTX → PDF, PNG, JPG, TXT, MD
+- **بيانات · Data:** JSON, YAML, TOML, XML, JSONL, VCF
+- **ترجمة · Subtitles:** SRT, VTT, ASS, SSA, LRC, TTML, SBV, SMI
+- **أرشيف · Archives:** ZIP, 7Z, RAR, TAR, GZ, BZ2, XZ (قراءة وكتابة / read & write)
+- **قصص مصوّرة · Comics:** CBZ, CBR, CB7
+- **خطوط · Fonts:** TTF, OTF, WOFF, WOFF2, EOT
+- **خرائط · Geo:** GeoJSON, KML, KMZ, GPX
+- **ثلاثي الأبعاد · 3D:** STL, OBJ, PLY, GLB
+- **صوت وفيديو · Audio & Video:** عبر FFmpeg.wasm — MP3, WAV, FLAC, OGG, OPUS, M4A, AAC, WMA, AIFF… / MP4, WebM, MKV, MOV, AVI, WMV, FLV, GIF…
+
+واجهة بالعربية والإنجليزية والفرنسية، وضع نهاري وليلي، ولوحة «ما الذي يعمل وما الذي لا يعمل؟» توضّح حدود كل صيغة بصدق.
+Arabic / English / French UI, light & dark themes, and an honest "what works and what doesn't" panel.
+
+صُنع لكريم مكي.
