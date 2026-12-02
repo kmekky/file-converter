@@ -647,7 +647,7 @@ async function ocrW(setSt){if(_ocrW)return _ocrW;if(!navigator.onLine)throw new 
 function ocrHtml(t){return String(t||'').split(/\n[ \t]*\n/).map(function(p){return p.split('\n').map(function(l){return l.trim()}).filter(Boolean).join(' ')}).filter(Boolean).map(function(p){return'<p>'+esc(p)+'</p>'}).join('')}
 async function ocrCanvas(w,c,prog){_ocrLog=prog?function(m){if(m&&m.status=='recognizing text'&&typeof m.progress=='number')prog(m.progress)}:null;try{var r=await w.recognize(c);return(r&&r.data&&r.data.text)||''}finally{_ocrLog=null}}
 async function ocrPdfToHtml(doc,sel,prog,setSt){var w=await ocrW(setSt),h='';
- for(var k=0;k<sel.length;k++){setSt&&setSt(T('ocrPg')+' '+(k+1)+'/'+sel.length);var c=await pdfRender(doc,sel[k],2.2);
+ for(var k=0;k<sel.length;k++){setSt&&setSt(T('ocrPg')+' '+(k+1)+'/'+sel.length);var c=await pdfRender(doc,sel[k],3);
   var t=await ocrCanvas(w,c,function(x){prog&&prog((k+x)/sel.length)});c.width=c.height=0;h+=ocrHtml(t);if(k<sel.length-1)h+='<hr>'}
  return h}
 async function scannedToDocx(doc,sel,nm,prog){var h='<p><i>'+esc(T('scannedW'))+'</i></p>';
