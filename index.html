@@ -70,6 +70,19 @@ footer{max-width:900px;margin:0 auto;padding:10px 14px 28px;color:var(--mut);fon
 .resl{width:100%}.resl summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
 button.sm{min-height:40px;font-size:13px;margin:3px 3px 0 0}
 .cap h3{margin:14px 0 4px;font-size:15px}
+
+/* V6: quick ring */
+.rg-bg{position:fixed;inset:0;z-index:50;background:rgba(8,14,15,.62);display:flex;align-items:center;justify-content:center;padding:16px}
+.rg-box{background:var(--panel);border:1px solid var(--line);border-radius:24px;width:min(100%,380px);padding:16px 12px 14px;text-align:center}
+.rg-t{margin:0 0 2px;font-weight:700;font-size:17px}.rg-s{margin:0 0 6px;color:var(--mut);font-size:14px;word-break:break-all}
+.rg{position:relative;width:300px;height:300px;margin:0 auto;max-width:100%}
+.rg-c{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:var(--acc);color:var(--on);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;text-align:center;line-height:1.1;padding:4px;direction:ltr}
+.rg-b{position:absolute;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;padding:2px;font-weight:700;font-size:13px;direction:ltr;background:var(--acc2);border:2px solid var(--acc);color:var(--ink)}
+.rg-b.d{background:var(--acc);color:var(--on)}
+.rg-b:focus-visible{outline:3px solid var(--warn)}
+.rg-x{margin-top:6px;min-height:44px}
+.rg-prog{height:8px;background:var(--line);border-radius:6px;overflow:hidden;margin:10px 18px 0}.rg-prog i{display:block;height:100%;width:0;background:var(--acc)}
+@media(max-width:340px){.rg{transform:scale(.9)}}
 </style>
 </head>
 <body>
@@ -101,23 +114,23 @@ button.sm{min-height:40px;font-size:13px;margin:3px 3px 0 0}
 <script>
 (function(){
 'use strict';
-var VERSION='5';
+var VERSION='6';
 var I={
-ar:{app:'محوّل الملفات',credit:'صُنع لكريم مكي',ver:'الإصدار 5',dropT:'اسحب الملفات هنا أو المس للاختيار',dropS:'صور (HEIC وRAW وPSD وTIFF) · PDF · Word · Excel · PowerPoint · كتب إلكترونية · أرشيف · صوت · فيديو · خطوط · ترجمة · بيانات',priv:'التحويل يتم على جهازك داخل المتصفح، ولا تُرفع ملفاتك لأي خادم. بعض الصيغ (الفيديو والصوت الإضافي) تنزّل مكوّن FFmpeg من الإنترنت أول مرة فقط، وصيغ مثل RAW وJPEG XL و7Z تنزّل مكوّناً صغيراً من موقع المحوّل نفسه، ومحرك التعرّف على الحروف (OCR) يُنزَّل من الإنترنت عند أول تحويل لملف ممسوح ضوئياً.',
+ar:{app:'محوّل الملفات',credit:'صُنع لكريم مكي',ver:'الإصدار 6',dropT:'اسحب الملفات هنا أو المس للاختيار',dropS:'صور (HEIC وRAW وPSD وTIFF) · PDF · Word · Excel · PowerPoint · كتب إلكترونية · أرشيف · صوت · فيديو · خطوط · ترجمة · بيانات',priv:'التحويل يتم على جهازك داخل المتصفح، ولا تُرفع ملفاتك لأي خادم. بعض الصيغ (الفيديو والصوت الإضافي) تنزّل مكوّن FFmpeg من الإنترنت أول مرة فقط، وصيغ مثل RAW وJPEG XL و7Z تنزّل مكوّناً صغيراً من موقع المحوّل نفسه، ومحرك التعرّف على الحروف (OCR) يُنزَّل من الإنترنت عند أول تحويل لملف ممسوح ضوئياً.',
 to:'تحويل إلى',convert:'حوّل',all:'حوّل الكل',clear:'مسح القائمة',download:'تنزيل',share:'مشاركة',zip:'تنزيل الكل ZIP',mergeImg:'ادمج الصور في PDF واحد',mergePdf:'ادمج ملفات PDF في ملف واحد',
 quality:'الجودة',size:'الحجم',orig:'الأصلي',scale:'دقة الصفحات',bitrate:'معدل البت',rot:'تدوير',gray:'تدرّج رمادي',no:'لا',yes:'نعم',pages:'الصفحات (مثال 1-3,5)',allp:'كل الصفحات',res:'الدقة',every:'كل (ثانية)',gw:'عرض GIF',fps:'إطارات/ث',shift:'إزاحة (ثانية)',wait:'في الانتظار',working:'جارٍ التحويل…',done:'تم',fail:'تعذّر التحويل: ',unsup:'نوع الملف غير مدعوم',noTarget:'لا توجد صيغ تحويل متاحة لهذا النوع',
 pg:'صفحة',loadff:'جارٍ تنزيل مكوّن FFmpeg (حوالي 30 ميجابايت، مرة واحدة)…',ffnet:'يحتاج هذا التحويل اتصالاً بالإنترنت لتنزيل مكوّن أول مرة.',big:'الملف كبير وقد يتعذّر على الموبايل: ',slide:'الشريحة',
 rawprev:'تعذّر فكّ RAW كاملاً، تم استخراج الصورة المعاينة المضمّنة في الملف…',nowebp:'متصفحك لا يدعم حفظ WEBP',scanned:'لا يوجد نص في هذا الـPDF (ممسوح ضوئياً؟)',scannedW:'ملاحظة: هذا الـPDF ممسوح ضوئياً وتعذّر التعرّف على الحروف (يحتاج اتصالاً بالإنترنت أول مرة)، لذلك وُضعت كل صفحة كصورة داخل ملف Word والنص غير قابل للتعديل.',loadocr:'يتم تنزيل محرك التعرّف على الحروف (أول مرة فقط)…',ocrPg:'التعرّف على النص في صفحة',ocrNote:'ملاحظة: هذا الملف ممسوح ضوئياً، وقد استُخرج النص بالتعرّف الضوئي على الحروف (OCR) فأصبح قابلاً للتعديل — راجعه، فالدقة تختلف حسب جودة المسح.',noocr:'لم يُعثر على نص في هذه الصورة',toolong:'الصفحات طويلة جداً لصورة واحدة',nolatlon:'لا توجد أعمدة خط عرض/طول (lat/lon)',nocues:'لم يتم العثور على سطور ترجمة',empty:'لا توجد ملفات داخل الأرشيف',nosub:'لا توجد ترجمة داخل الفيديو',files:'استخراج الملفات',filesN:'ملف',zipAll:'تنزيل الكل كـ ZIP',
 tg:{files:'استخراج الملفات',split:'تقسيم (ZIP لكل صفحة)',pages:'اختيار صفحات → PDF',compress:'ضغط (تحويل لصور)',long:'صورة طويلة واحدة',frames:'إطارات (ZIP)',cbz:'CBZ'},
 capT:'ما الذي يعمل وما الذي لا يعمل؟',y:'يعمل',p:'جزئي',n:'غير ممكن',theme:{auto:'تلقائي',day:'نهاري',night:'ليلي'},inst:'ثبّت المحوّل كتطبيق على هاتفك',instBtn:'تثبيت'},
-en:{app:'File Converter',credit:'Made for Karim Mekky',ver:'Version 5',dropT:'Drag files here or tap to choose',dropS:'Images (HEIC, RAW, PSD, TIFF) · PDF · Word · Excel · PowerPoint · e-books · archives · audio · video · fonts · subtitles · data',priv:'Conversion runs on your device in the browser; your files are never uploaded. Some formats (video, extra audio) download the FFmpeg component once from the internet, and formats like RAW, JPEG XL and 7Z load a small component from this site itself. The OCR engine also downloads from the internet the first time a scanned file is converted.',
+en:{app:'File Converter',credit:'Made for Karim Mekky',ver:'Version 6',dropT:'Drag files here or tap to choose',dropS:'Images (HEIC, RAW, PSD, TIFF) · PDF · Word · Excel · PowerPoint · e-books · archives · audio · video · fonts · subtitles · data',priv:'Conversion runs on your device in the browser; your files are never uploaded. Some formats (video, extra audio) download the FFmpeg component once from the internet, and formats like RAW, JPEG XL and 7Z load a small component from this site itself. The OCR engine also downloads from the internet the first time a scanned file is converted.',
 to:'Convert to',convert:'Convert',all:'Convert all',clear:'Clear list',download:'Download',share:'Share',zip:'Download all as ZIP',mergeImg:'Merge images into one PDF',mergePdf:'Merge PDFs into one',
 quality:'Quality',size:'Size',orig:'Original',scale:'Page resolution',bitrate:'Bitrate',rot:'Rotate',gray:'Grayscale',no:'No',yes:'Yes',pages:'Pages (e.g. 1-3,5)',allp:'All pages',res:'Resolution',every:'Every (sec)',gw:'GIF width',fps:'Frames/s',shift:'Shift (sec)',wait:'Waiting',working:'Converting…',done:'Done',fail:'Conversion failed: ',unsup:'Unsupported file type',noTarget:'No conversions available for this type',
 pg:'page',loadff:'Downloading the FFmpeg component (about 30 MB, once)…',ffnet:'This conversion needs internet the first time to download a component.',big:'Large file, may fail on a phone: ',slide:'Slide',
 rawprev:'Full RAW decoding failed, extracted the preview image embedded in the file…',nowebp:'Your browser cannot save WEBP',scanned:'No text in this PDF (scanned?)',scannedW:'Note: this PDF is scanned and OCR was not possible (internet is needed the first time), so each page was placed as an image inside the Word file and the text is not editable.',loadocr:'Downloading the OCR engine (first time only)…',ocrPg:'Recognizing text on page',ocrNote:'Note: this file is scanned; the text was extracted with OCR and is now editable — review it, as accuracy depends on scan quality.',noocr:'No text found in this image',toolong:'Pages are too tall for one image',nolatlon:'No latitude/longitude (lat/lon) columns found',nocues:'No subtitle lines found',empty:'The archive is empty',nosub:'no subtitle track in the video',files:'Extract files',filesN:'files',zipAll:'Download all as ZIP',
 tg:{files:'Extract files',split:'Split (ZIP, one per page)',pages:'Pick pages → PDF',compress:'Compress (rasterizes)',long:'One long image',frames:'Frames (ZIP)',cbz:'CBZ'},
 capT:'What works and what does not',y:'Works',p:'Partial',n:'Not possible',theme:{auto:'Auto',day:'Day',night:'Night'},inst:'Install the converter as an app on your phone',instBtn:'Install'},
-fr:{app:'Convertisseur de fichiers',credit:'Fait pour Karim Mekky',ver:'Version 5',dropT:'Glissez les fichiers ici ou touchez pour choisir',dropS:'Images (HEIC, RAW, PSD, TIFF) · PDF · Word · Excel · PowerPoint · livres numériques · archives · audio · vidéo · polices · sous-titres · données',priv:'La conversion se fait sur votre appareil, dans le navigateur ; vos fichiers ne sont jamais envoyés. Certains formats (vidéo, audio supplémentaire) téléchargent une fois le composant FFmpeg depuis Internet, et des formats comme RAW, JPEG XL et 7Z chargent un petit composant depuis ce site. Le moteur OCR est aussi téléchargé depuis Internet à la première conversion de fichier scanné.',
+fr:{app:'Convertisseur de fichiers',credit:'Fait pour Karim Mekky',ver:'Version 6',dropT:'Glissez les fichiers ici ou touchez pour choisir',dropS:'Images (HEIC, RAW, PSD, TIFF) · PDF · Word · Excel · PowerPoint · livres numériques · archives · audio · vidéo · polices · sous-titres · données',priv:'La conversion se fait sur votre appareil, dans le navigateur ; vos fichiers ne sont jamais envoyés. Certains formats (vidéo, audio supplémentaire) téléchargent une fois le composant FFmpeg depuis Internet, et des formats comme RAW, JPEG XL et 7Z chargent un petit composant depuis ce site. Le moteur OCR est aussi téléchargé depuis Internet à la première conversion de fichier scanné.',
 to:'Convertir en',convert:'Convertir',all:'Tout convertir',clear:'Vider la liste',download:'Télécharger',share:'Partager',zip:'Tout télécharger en ZIP',mergeImg:'Fusionner les images en un PDF',mergePdf:'Fusionner les PDF en un seul',
 quality:'Qualité',size:'Taille',orig:'Originale',scale:'Résolution des pages',bitrate:'Débit',rot:'Rotation',gray:'Niveaux de gris',no:'Non',yes:'Oui',pages:'Pages (ex. 1-3,5)',allp:'Toutes les pages',res:'Résolution',every:'Toutes les (s)',gw:'Largeur GIF',fps:'Images/s',shift:'Décalage (s)',wait:'En attente',working:'Conversion…',done:'Terminé',fail:'Échec de la conversion : ',unsup:'Type de fichier non pris en charge',noTarget:'Aucune conversion disponible pour ce type',
 pg:'page',loadff:'Téléchargement du composant FFmpeg (environ 30 Mo, une seule fois)…',ffnet:'Cette conversion nécessite Internet la première fois pour télécharger un composant.',big:'Fichier volumineux, risque d\'échec sur téléphone : ',slide:'Diapositive',
@@ -1164,6 +1177,44 @@ window.addEventListener('appinstalled',function(){$('instBar').classList.add('hi
 if('serviceWorker' in navigator&&location.protocol!='file:')navigator.serviceWorker.register('sw.js').catch(function(){});
 window.__cv={addFiles:addFiles,S:S,run:run,EXTFAM:EXTFAM,TG:TG};
 applyLang();
+/* ===== V6: share target, quick ring, native bridge ===== */
+I.ar.ringT='اختر الصيغة المطلوبة';I.en.ringT='Choose the target format';I.fr.ringT='Choisissez le format cible';
+I.ar.ringMore='خيارات أخرى';I.en.ringMore='More options';I.fr.ringMore='Plus d’options';
+I.ar.ringDone='تم التحويل وبدأ التنزيل';I.en.ringDone='Converted, download started';I.fr.ringDone='Converti, téléchargement lancé';
+I.ar.ringMany='تم التحويل، التنزيل من القائمة';I.en.ringMany='Converted, download from the list';I.fr.ringMany='Converti, téléchargez depuis la liste';
+I.ar.ringClose='إغلاق';I.en.ringClose='Close';I.fr.ringClose='Fermer';
+function ringClose(){var o=document.getElementById('rgBg');if(o)o.remove()}
+function ringOpen(items){ringClose();items=items.filter(function(i){return i.fam&&targetsOf(i).length});if(!items.length)return;
+ var first=items[0],tg=targetsOf(first).slice(),d=first.target,order=[d].concat(tg.filter(function(x){return x!=d})).slice(0,8);
+ var bg=el('div','rg-bg');bg.id='rgBg';bg.setAttribute('role','dialog');bg.setAttribute('aria-modal','true');
+ var box=el('div','rg-box');box.innerHTML='<p class="rg-t"></p><p class="rg-s"></p><div class="rg"></div><div class="rg-prog hide"><i></i></div><p class="rg-s rg-msg"></p>';
+ box.querySelector('.rg-t').textContent=T('ringT');box.querySelector('.rg-s').textContent=first.file.name+(items.length>1?' (+'+(items.length-1)+')':'');
+ var ring=box.querySelector('.rg'),ctr=el('div','rg-c');ctr.textContent=(fext(first.file)||'?').slice(0,5).toUpperCase();ring.appendChild(ctr);
+ var R=108,n=order.length;
+ order.forEach(function(t,k){var a=-Math.PI/2+2*Math.PI*k/n,b=el('button','rg-b'+(k==0?' d':''));b.type='button';b.style.left=(150+R*Math.cos(a))+'px';b.style.top=(150+R*Math.sin(a))+'px';b.textContent=t=='docx'?'DOCX':t.toUpperCase().slice(0,6);b.title=tlabel(t);b.setAttribute('aria-label',tlabel(t));
+  b.addEventListener('click',function(){ringGo(items,t,box)});ring.appendChild(b)});
+ var more=el('button','rg-x');more.type='button';more.textContent=T('ringMore');more.addEventListener('click',ringClose);box.appendChild(more);
+ bg.appendChild(box);bg.addEventListener('click',function(e){if(e.target==bg)ringClose()});document.body.appendChild(bg);
+ var f=ring.querySelector('.rg-b');if(f)f.focus()}
+async function ringGo(items,t,box){var ring=box.querySelector('.rg'),pr=box.querySelector('.rg-prog'),msg=box.querySelector('.rg-msg');
+ [].forEach.call(box.querySelectorAll('button'),function(b){b.disabled=true});pr.classList.remove('hide');
+ var run1=items.filter(function(i){return targetsOf(i).indexOf(t)>=0});if(!run1.length)run1=[items[0]];
+ for(var k=0;k<run1.length;k++){var it=run1[k];it.target=t;it.status='idle';it.res=null;msg.textContent=it.file.name;await run(it);pr.firstChild.style.width=Math.round((k+1)/run1.length*100)+'%'}
+ var ok=run1.filter(function(i){return i.status=='done'&&i.res&&i.res.length});
+ if(ok.length==1&&ok[0].res.length==1){dl(ok[0].res[0]);msg.textContent=T('ringDone')}
+ else if(ok.length){msg.textContent=T('ringMany')}
+ else{msg.textContent=(run1[0].err||T('fail'))}
+ var c=el('button','rg-x');c.type='button';c.textContent=T('ringClose');c.addEventListener('click',ringClose);box.appendChild(c);c.focus()}
+function receive(files){var before=S.files.length;addFiles(files);ringOpen(S.files.slice(before))}
+async function takeShared(){var m=/[?&]share=(\d+)/.exec(location.search);if(!m)return;
+ try{history.replaceState(null,'',location.pathname)}catch(e){}
+ if(!window.caches)return;var c=await caches.open('cv-share'),ks=await c.keys(),fs=[];
+ for(var i=0;i<ks.length;i++){var r=await c.match(ks[i]);if(!r)continue;var b=await r.blob(),nm='file';try{nm=decodeURIComponent(r.headers.get('X-Name')||'file')}catch(e){}fs.push(new File([b],nm,{type:b.type}))}
+ for(i=0;i<ks.length;i++)await c.delete(ks[i]);if(fs.length)receive(fs)}
+window.fileeReceive=receive;
+window.__cv.receive=receive;
+takeShared();
+
 
 })();
 </script>

@@ -3,7 +3,7 @@
 تطبيق ويب (PWA) يحوّل الملفات على جهازك مباشرة داخل المتصفح — لا تُرفع ملفاتك إلى أي خادم.
 A web app (PWA) that converts files locally in your browser — your files never leave your device.
 
-**الإصدار 5 · Version 5** — https://kmekky.github.io/file-converter/
+**الإصدار 6 · Version 6** — https://kmekky.github.io/file-converter/
 
 ## ماذا يحوّل؟ · What it converts
 
@@ -25,3 +25,12 @@ A web app (PWA) that converts files locally in your browser — your files never
 Arabic / English / French UI, light & dark themes, and an honest "what works and what doesn't" panel.
 
 صُنع لكريم مكي.
+
+## الإصدار 6 · Version 6
+
+- **حلقة الصيغ:** عند وصول ملف عبر «مشاركة» أو من الفقاعة العائمة تظهر حلقة بأنسب الصيغ، لمسة واحدة تحوّل وتنزّل. النسخة العادية بكاملها كما هي.
+- **المشاركة من أندرويد:** بعد تثبيت التطبيق، اختر «مشاركة» ثم «محوّل الملفات» من أي تطبيق (يلزم إعادة التثبيت مرة واحدة ليسجّل النظام هدف المشاركة).
+- **الفقاعة العائمة (أندرويد 10+):** مجلد `android/` فيه `Filee-Bubble-1.0.apk` والمصدر. تظهر فقاعة فوق أي تطبيق: المسها لاختيار ملف، أو أفلت ملفاً عليها إن كان التطبيق المصدر يدعم السحب بين النوافذ. التثبيت يدوي (السماح بالتثبيت من مصدر غير معروف).
+- النسخة 5 محفوظة في `v5-original/` وفي سجل git.
+
+Round ring of target formats on Share / bubble arrival, Android share target, and a native floating bubble (`android/`). V5 is kept in `v5-original/`.
