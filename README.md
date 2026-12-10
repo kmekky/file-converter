@@ -3,7 +3,7 @@
 تطبيق ويب (PWA) يحوّل الملفات على جهازك مباشرة داخل المتصفح — لا تُرفع ملفاتك إلى أي خادم.
 A web app (PWA) that converts files locally in your browser — your files never leave your device.
 
-**الإصدار 6 · Version 6** — https://kmekky.github.io/file-converter/
+**الإصدار 7 · Version 7** — https://kmekky.github.io/file-converter/
 
 ## ماذا يحوّل؟ · What it converts
 
@@ -25,6 +25,14 @@ A web app (PWA) that converts files locally in your browser — your files never
 Arabic / English / French UI, light & dark themes, and an honest "what works and what doesn't" panel.
 
 صُنع لكريم مكي.
+
+## الإصدار 7 · Version 7
+
+- **فتح PDF مقفول بكلمة سر:** لو الملف متقفّل بكلمة سر، التطبيق بيطلبها في شاشة جوه التطبيق، بيفتح الملف ويكمّل التحويل عادي. كلمة السر غلط: رسالة واضحة وإعادة محاولة. الملفات المقفولة بأذونات بس (owner password) من غير كلمة فتح بتتفتح من غير ما تسأل. الكلمة بتتفضل على الجهاز، ومش بتتبعت لأي مكان، وبتتنسى أول ما الملف يتشال من القائمة.
+- **علامة القفل:** الملف المقفول بيظهر عليه «🔒 مقفول بكلمة سر» في القائمة قبل التحويل.
+- ملاحظة: تقسيم الصفحات واختيار صفحات ودمج ملفات PDF المقفولة بيخرج صفحات كصور (١٤٤ dpi) لأن مكتبة التجميع مش بتقرأ الملفات المتشفّرة؛ باقي التحويلات (Word، نص، HTML، EPUB، PPTX، صور، ضغط) بتخرج بجودة كاملة.
+
+Open password-protected PDFs: the app asks for the password in-app and converts normally, all on the device. Owner-password-only files open without asking. A lock badge marks encrypted files. Splitting, page selection and merging of encrypted files come out as page images (144 dpi), because the assembly library cannot read encrypted files; every other PDF conversion is full quality.
 
 ## الإصدار 6 · Version 6
 
